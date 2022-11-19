@@ -1,1 +1,0 @@
-![Server](https://imgur.com/a/NEC7cNg)
