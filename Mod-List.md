@@ -1,6 +1,8 @@
 # Welcome to the plutoniumCraft wiki!
 ## Plutonium Mod List:
 
+![](https://i.imgur.com/k7aGGp3.png)
+
 AutoRegLib
 Vazkii
 
